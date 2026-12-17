@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/cEaycevz5o/JDsjFIt0tdsFSJCE</id>
+  <title>arXiv Query: search_query=&amp;id_list=2006.10256&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-17T10:10:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2006.10256" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2006.10256v1</id>
+    <title>Array Programming with NumPy</title>
+    <updated>2020-06-18T03:39:27Z</updated>
+    <link href="https://arxiv.org/abs/2006.10256v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.10256v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Array programming provides a powerful, compact, expressive syntax for accessing, manipulating, and operating on data in vectors, matrices, and higher-dimensional arrays. NumPy is the primary array programming library for the Python language. It plays an essential role in research analysis pipelines in fields as diverse as physics, chemistry, astronomy, geoscience, biology, psychology, material science, engineering, finance, and economics. For example, in astronomy, NumPy was an important part of the software stack used in the discovery of gravitational waves and the first imaging of a black hole. Here we show how a few fundamental array concepts lead to a simple and powerful programming paradigm for organizing, exploring, and analyzing scientific data. NumPy is the foundation upon which the entire scientific Python universe is constructed. It is so pervasive that several projects, targeting audiences with specialized needs, have developed their own NumPy-like interfaces and array objects. Because of its central position in the ecosystem, NumPy increasingly plays the role of an interoperability layer between these new array computation libraries.</summary>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-18T03:39:27Z</published>
+    <arxiv:primary_category term="cs.MS"/>
+    <arxiv:journal_ref>Nature 585, 357 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Charles R. Harris</name>
+    </author>
+    <author>
+      <name>K. Jarrod Millman</name>
+    </author>
+    <author>
+      <name>Stéfan J. van der Walt</name>
+    </author>
+    <author>
+      <name>Ralf Gommers</name>
+    </author>
+    <author>
+      <name>Pauli Virtanen</name>
+    </author>
+    <author>
+      <name>David Cournapeau</name>
+    </author>
+    <author>
+      <name>Eric Wieser</name>
+    </author>
+    <author>
+      <name>Julian Taylor</name>
+    </author>
+    <author>
+      <name>Sebastian Berg</name>
+    </author>
+    <author>
+      <name>Nathaniel J. Smith</name>
+    </author>
+    <author>
+      <name>Robert Kern</name>
+    </author>
+    <author>
+      <name>Matti Picus</name>
+    </author>
+    <author>
+      <name>Stephan Hoyer</name>
+    </author>
+    <author>
+      <name>Marten H. van Kerkwijk</name>
+    </author>
+    <author>
+      <name>Matthew Brett</name>
+    </author>
+    <author>
+      <name>Allan Haldane</name>
+    </author>
+    <author>
+      <name>Jaime Fernández del Río</name>
+    </author>
+    <author>
+      <name>Mark Wiebe</name>
+    </author>
+    <author>
+      <name>Pearu Peterson</name>
+    </author>
+    <author>
+      <name>Pierre Gérard-Marchant</name>
+    </author>
+    <author>
+      <name>Kevin Sheppard</name>
+    </author>
+    <author>
+      <name>Tyler Reddy</name>
+    </author>
+    <author>
+      <name>Warren Weckesser</name>
+    </author>
+    <author>
+      <name>Hameer Abbasi</name>
+    </author>
+    <author>
+      <name>Christoph Gohlke</name>
+    </author>
+    <author>
+      <name>Travis E. Oliphant</name>
+    </author>
+    <arxiv:doi>10.1038/s41586-020-2649-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1038/s41586-020-2649-2" title="doi"/>
+  </entry>
+</feed>

@@ -1,0 +1,10 @@
+@article{https://doi.org/10.48550/arxiv.2006.10256,
+  doi = {10.48550/ARXIV.2006.10256},
+  url = {https://arxiv.org/abs/2006.10256},
+  author = {Harris, Charles R. and Millman, K. Jarrod and van der Walt, Stéfan J. and Gommers, Ralf and Virtanen, Pauli and Cournapeau, David and Wieser, Eric and Taylor, Julian and Berg, Sebastian and Smith, Nathaniel J. and Kern, Robert and Picus, Matti and Hoyer, Stephan and van Kerkwijk, Marten H. and Brett, Matthew and Haldane, Allan and del Río, Jaime Fernández and Wiebe, Mark and Peterson, Pearu and Gérard-Marchant, Pierre and Sheppard, Kevin and Reddy, Tyler and Weckesser, Warren and Abbasi, Hameer and Gohlke, Christoph and Oliphant, Travis E.},
+  keywords = {Mathematical Software (cs.MS), Computation (stat.CO), FOS: Computer and information sciences, FOS: Computer and information sciences},
+  title = {Array Programming with NumPy},
+  publisher = {arXiv},
+  year = {2020},
+  copyright = {Creative Commons Attribution 4.0 International}
+}

@@ -7,7 +7,11 @@ authors = [{ name = "Neco Kriel", email = "necokriel@gmail.com" }]
 requires-python = ">=3.11"
 dependencies = [
     "huginn",
+    "requests>=2.34.2",
 ]
+
+[project.scripts]
+bib_lookup = "bib_lookup.user_interface:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -27,13 +31,21 @@ testpaths = ["utests"]
 dev = [
     "basedpyright>=1.39.3",
     "pytest>=9.0.2",
+    "types-requests>=2.33.0.20261030",
 ]
 
 [tool.basedpyright]
-include = ["src"]
-extraPaths = ["src"]
+include = ["src", "utests"]
+extraPaths = ["src", "utests"]
 venvPath = "."
 venv = ".venv"
 pythonVersion = "3.11"
+
+## --- rules to enforce
 reportMissingImports = true
 reportMissingTypeStubs = false
+
+## --- rules to suppress
+reportExplicitAny = "none"  # parsed json is genuinely heterogeneous
+reportAny = "none"  # noisy cascade of the above
+reportUnusedCallResult = "none"  # tests call for the raise or the request; `unittest.main()` returns a value

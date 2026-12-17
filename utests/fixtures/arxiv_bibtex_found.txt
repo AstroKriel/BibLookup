@@ -1,0 +1,10 @@
+@misc{harris2020arrayprogrammingnumpy,
+      title={Array Programming with NumPy}, 
+      author={Charles R. Harris and K. Jarrod Millman and Stéfan J. van der Walt and Ralf Gommers and Pauli Virtanen and David Cournapeau and Eric Wieser and Julian Taylor and Sebastian Berg and Nathaniel J. Smith and Robert Kern and Matti Picus and Stephan Hoyer and Marten H. van Kerkwijk and Matthew Brett and Allan Haldane and Jaime Fernández del Río and Mark Wiebe and Pearu Peterson and Pierre Gérard-Marchant and Kevin Sheppard and Tyler Reddy and Warren Weckesser and Hameer Abbasi and Christoph Gohlke and Travis E. Oliphant},
+      year={2020},
+      eprint={2006.10256},
+      archivePrefix={arXiv},
+      primaryClass={cs.MS},
+      doi={https://doi.org/10.1038/s41586-020-2649-2},
+      url={https://arxiv.org/abs/2006.10256}, 
+}
