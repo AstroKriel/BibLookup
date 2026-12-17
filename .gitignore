@@ -1,0 +1,21 @@
+# secrets: every file in configs/ ending in .secret, e.g. configs/scix.secret
+*.secret
+
+# python
+__pycache__/
+*.py[codz]
+*.egg-info/
+dist/
+build/
+
+# virtual environments
+.venv
+venv/
+env/
+.env
+.envrc
+
+# tools
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/

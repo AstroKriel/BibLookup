@@ -1,0 +1,39 @@
+[project]
+name = "bib_lookup"
+version = "0.1.0"
+description = "bib_lookup: look up a paper by its arXiv id or DOI, and show the BibTeX entry each source holds"
+readme = "README.md"
+authors = [{ name = "Neco Kriel", email = "necokriel@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "huginn",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+sources = ["src"]
+
+[tool.uv.sources]
+huginn = { git = "https://github.com/AstroKriel/TerminalInterface.git", rev = "944ea33dc6cc9ea2d8caa0e81abb294f83b93f0a" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["utests"]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.39.3",
+    "pytest>=9.0.2",
+]
+
+[tool.basedpyright]
+include = ["src"]
+extraPaths = ["src"]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.11"
+reportMissingImports = true
+reportMissingTypeStubs = false
